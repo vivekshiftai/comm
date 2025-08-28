@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-CommunicationInfrastructureApplication<Communication-Infrastructure>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.ShiftAI.Communication.Infrastructure.CommunicationInfrastructureApplication",
+            "projectName": "Communication-Infrastructure",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
